@@ -1,0 +1,511 @@
+customer_id,age,income,gender,education,purchase_amount,loyalty_score,region,is_premium,signup_date
+1001,40,76186.69,Male,Master,37.09,1.7,East,False,2022-01-01
+1002,33,167298.23,Male,High School,5.61,6.6,North,True,2022-01-04
+1003,42,11862.6,Female,High School,17.15,,South,True,2022-01-07
+1004,53,56975.43,Female,High School,62.07,2.7,West,False,2022-01-10
+1005,32,21579.22,Male,,243.37,8.1,South,False,2022-01-13
+1006,32,24595.03,Female,Master,127.31,,West,False,2022-01-16
+1007,53,22608.58,Male,Bachelor,107.82,9.5,East,False,2022-01-19
+1008,44,18193.28,Female,High School,52.11,9.6,South,False,2022-01-22
+1009,29,37752.89,Female,Bachelor,402.69,5.7,North,False,2022-01-25
+1010,41,18680.58,Female,Master,75.88,9.8,South,False,2022-01-28
+1011,29,45087.73,Female,Bachelor,13.67,7.8,South,False,2022-01-31
+1012,29,34884.91,Female,High School,143.98,2.5,North,False,2022-02-03
+1013,37,29996.67,Male,High School,18.13,5.3,South,True,2022-02-06
+1014,18,17570.02,Female,High School,63.52,7.5,South,True,2022-02-09
+1015,18,22892.92,Male,Bachelor,106.21,3.2,East,False,2022-02-12
+1016,28,66457.17,Female,Master,310.99,6.8,East,False,2022-02-15
+1017,22,54216.13,Female,High School,102.05,7.0,East,False,2022-02-18
+1018,38,16613.25,Female,High School,181.73,2.5,North,False,2022-02-21
+1019,24,39319.11,Female,High School,740.4,6.1,North,False,2022-02-24
+1020,18,66244.63,Female,PhD,21.15,7.9,East,False,2022-02-27
+1021,52,9551.71,Female,High School,48.18,5.5,South,False,2022-03-02
+1022,32,56088.62,Female,Master,75.27,,North,False,2022-03-05
+1023,35,21373.37,Male,Bachelor,82.18,1.1,West,False,2022-03-08
+1024,18,57324.24,Male,Bachelor,79.4,,East,False,2022-03-11
+1025,28,19720.08,Male,High School,357.26,9.3,South,False,2022-03-14
+1026,36,8570.61,Male,High School,187.78,3.1,North,False,2022-03-17
+1027,21,9877.02,Female,Bachelor,140.44,6.7,East,False,2022-03-20
+1028,39,37739.7,Male,Master,55.52,3.0,East,False,2022-03-23
+1029,27,44702.2,Non-binary,Bachelor,260.41,3.9,East,False,2022-03-26
+1030,31,17615.72,Male,,465.37,8.6,East,True,2022-03-29
+1031,27,60528.76,Male,High School,258.22,7.6,West,False,2022-04-01
+1032,57,9612.16,Female,PhD,0.23,1.9,South,False,2022-04-04
+1033,34,34445.59,Female,Master,151.76,4.9,North,False,2022-04-07
+1034,22,13782.94,Female,High School,7.87,1.3,East,False,2022-04-10
+1035,44,21558.62,Female,PhD,44.68,5.3,East,False,2022-04-13
+1036,20,37718.99,Female,Bachelor,9.21,7.0,East,False,2022-04-16
+1037,37,18245.42,Male,Bachelor,138.87,2.1,North,False,2022-04-19
+1038,18,26698.31,Non-binary,Master,174.04,3.6,North,False,2022-04-22
+1039,19,81229.54,Non-binary,Master,18.24,4.6,West,False,2022-04-25
+1040,37,22890.71,Female,Bachelor,72.64,9.3,East,False,2022-04-28
+1041,43,70866.54,Male,High School,91.39,9.9,West,False,2022-05-01
+1042,37,14709.29,Female,Bachelor,69.08,1.4,East,True,2022-05-04
+1043,33,55483.63,Male,PhD,19.35,7.8,East,False,2022-05-07
+1044,31,115065.28,Male,High School,81.44,4.3,East,False,2022-05-10
+1045,18,5027.53,Male,Bachelor,208.65,4.5,West,False,2022-05-13
+1046,26,19196.51,Female,Bachelor,11.05,,East,True,2022-05-16
+1047,29,57621.88,Female,Bachelor,12.54,,East,False,2022-05-19
+1048,47,30870.73,Female,Bachelor,65.72,9.6,North,False,2022-05-22
+1049,39,48869.89,Female,PhD,426.39,6.2,South,True,2022-05-25
+1050,18,22399.9,Male,High School,165.65,,East,False,2022-05-28
+1051,38,38920.32,Male,High School,170.29,8.1,North,False,2022-05-31
+1052,30,32063.01,Male,High School,67.39,3.3,North,False,2022-06-03
+1053,26,92431.73,Non-binary,Master,135.09,6.1,South,False,2022-06-06
+1054,42,,Male,Bachelor,1.53,,North,True,2022-06-09
+1055,47,47575.92,Female,High School,151.63,6.9,North,False,2022-06-12
+1056,46,26121.09,Female,Master,366.77,3.2,South,True,2022-06-15
+1057,24,24585.57,Male,Master,142.23,2.7,West,False,2022-06-18
+1058,31,25692.48,Female,Master,310.36,9.3,South,False,2022-06-21
+1059,38,49789.62,Female,PhD,193.09,1.9,North,False,2022-06-24
+1060,46,25931.47,Female,High School,19.27,5.6,North,True,2022-06-27
+1061,29,45789.95,Female,Master,349.11,3.0,East,False,2022-06-30
+1062,32,191055.77,Male,Bachelor,10.31,1.4,South,False,2022-07-03
+1063,21,72904.07,Male,Master,114.52,1.3,West,False,2022-07-06
+1064,20,27978.21,Female,Master,23.0,2.6,East,False,2022-07-09
+1065,44,94937.22,Female,Master,1.77,8.8,East,False,2022-07-12
+1066,51,26200.66,Male,Bachelor,82.24,3.5,North,False,2022-07-15
+1067,34,7111.73,Female,High School,52.44,9.6,East,False,2022-07-18
+1068,47,16212.39,Female,Bachelor,99.83,6.2,North,False,2022-07-21
+1069,39,8130.41,Female,PhD,129.13,4.9,West,True,2022-07-24
+1070,27,27413.45,Male,PhD,6.71,6.2,East,False,2022-07-27
+1071,39,36854.56,Female,High School,19.69,5.7,South,False,2022-07-30
+1072,53,138850.05,Female,High School,122.68,7.8,North,False,2022-08-02
+1073,34,47171.35,Male,High School,63.05,3.5,North,False,2022-08-05
+1074,53,30476.76,Male,Master,195.94,4.2,East,True,2022-08-08
+1075,18,70511.03,Non-binary,Master,158.46,9.0,North,False,2022-08-11
+1076,44,6192.49,Male,High School,280.24,9.5,East,True,2022-08-14
+1077,36,43848.32,Female,Bachelor,176.89,9.0,North,True,2022-08-17
+1078,31,67284.97,Female,Master,84.3,4.8,East,False,2022-08-20
+1079,36,11127.01,Male,Master,167.65,8.0,West,True,2022-08-23
+1080,18,90671.94,Female,Bachelor,48.32,5.3,East,False,2022-08-26
+1081,32,,Male,Bachelor,54.86,5.5,East,True,2022-08-29
+1082,39,,Female,Bachelor,233.37,2.8,North,False,2022-09-01
+1083,52,60248.05,Male,High School,88.7,6.3,North,False,2022-09-04
+1084,28,223363.17,Female,Bachelor,240.21,2.7,East,False,2022-09-07
+1085,25,42002.86,Male,Bachelor,259.25,4.0,South,False,2022-09-10
+1086,28,44292.76,Male,Master,292.33,8.7,South,False,2022-09-13
+1087,45,25147.44,Non-binary,Bachelor,372.68,2.9,North,False,2022-09-16
+1088,38,18400.34,Male,Master,84.58,1.6,North,False,2022-09-19
+1089,28,70563.53,Female,High School,57.6,1.6,North,False,2022-09-22
+1090,41,18308.72,Male,Bachelor,130.91,9.5,West,False,2022-09-25
+1091,36,38455.35,Female,,69.58,5.6,North,False,2022-09-28
+1092,46,24782.03,Male,High School,137.85,,East,False,2022-10-01
+1093,26,53272.94,Non-binary,Master,183.42,8.3,North,False,2022-10-04
+1094,31,47426.18,Female,PhD,174.91,8.5,East,False,2022-10-07
+1095,30,83285.68,Male,High School,70.39,4.0,South,False,2022-10-10
+1096,18,24148.73,Male,Bachelor,27.38,7.2,West,False,2022-10-13
+1097,38,29263.61,Male,Master,84.46,7.9,West,False,2022-10-16
+1098,38,16597.2,Female,High School,23.08,6.9,South,False,2022-10-19
+1099,35,25452.4,Male,Bachelor,331.22,2.4,West,False,2022-10-22
+1100,32,,Female,Master,63.67,8.9,West,False,2022-10-25
+1101,18,66542.15,Male,Bachelor,25.17,5.9,West,True,2022-10-28
+1102,29,17365.97,Male,High School,3.87,,West,False,2022-10-31
+1103,30,72815.54,Female,Bachelor,155.69,4.8,North,False,2022-11-03
+1104,25,107420.93,Female,Master,151.96,1.3,East,False,2022-11-06
+1105,33,50551.5,Male,Bachelor,62.46,2.2,North,False,2022-11-09
+1106,39,162988.78,Male,High School,11.16,7.9,North,False,2022-11-12
+1107,57,19554.65,Male,Master,79.05,1.0,West,False,2022-11-15
+1108,37,13416.98,Female,High School,55.92,4.7,South,False,2022-11-18
+1109,38,8751.88,Female,Master,169.57,5.7,East,False,2022-11-21
+1110,34,120190.76,Female,High School,139.63,1.5,West,False,2022-11-24
+1111,18,61297.39,Female,,68.02,9.8,West,False,2022-11-27
+1112,34,34736.01,Female,Bachelor,36.86,3.0,West,False,2022-11-30
+1113,35,45432.13,Female,Bachelor,663.88,3.7,North,False,2022-12-03
+1114,64,14759.01,Female,High School,90.77,3.7,North,False,2022-12-06
+1115,32,256940.95,Male,Bachelor,174.84,,South,True,2022-12-09
+1116,38,40270.6,Male,Master,22.72,1.0,North,False,2022-12-12
+1117,34,39636.9,Male,PhD,99.71,7.6,North,True,2022-12-15
+1118,20,64900.67,Male,Bachelor,4.19,,South,False,2022-12-18
+1119,48,53359.5,Female,Bachelor,105.62,3.0,East,False,2022-12-21
+1120,44,43438.75,Female,Master,498.71,7.0,East,False,2022-12-24
+1121,44,19295.37,Male,Master,72.73,7.7,South,False,2022-12-27
+1122,24,52953.78,Male,Bachelor,5.97,8.6,East,False,2022-12-30
+1123,51,163671.98,Female,Bachelor,4.72,4.8,North,False,2023-01-02
+1124,18,106546.42,Female,Bachelor,73.65,3.7,North,False,2023-01-05
+1125,42,129903.78,Male,Bachelor,26.16,3.9,East,False,2023-01-08
+1126,61,24125.57,Female,High School,3.54,7.4,East,False,2023-01-11
+1127,23,16453.87,Male,Bachelor,211.72,8.4,East,False,2023-01-14
+1128,28,32838.95,Male,Bachelor,92.02,2.6,North,False,2023-01-17
+1129,36,37971.07,Non-binary,Master,51.21,4.3,West,False,2023-01-20
+1130,28,87147.14,Non-binary,High School,345.51,9.1,East,True,2023-01-23
+1131,18,9377.12,Male,Bachelor,18.52,,East,False,2023-01-26
+1132,35,123456.02,Non-binary,Bachelor,468.26,9.9,East,False,2023-01-29
+1133,22,32003.28,Female,Bachelor,56.52,7.8,West,False,2023-02-01
+1134,40,25809.43,Female,High School,328.93,4.5,East,True,2023-02-04
+1135,23,16160.36,Female,Bachelor,138.55,6.3,East,False,2023-02-07
+1136,53,9663.53,Female,Bachelor,262.92,6.9,West,True,2023-02-10
+1137,25,70160.2,Female,Bachelor,620.4,,East,False,2023-02-13
+1138,31,38509.27,Female,Bachelor,51.04,5.9,South,False,2023-02-16
+1139,44,12939.39,Male,Bachelor,487.15,7.4,East,False,2023-02-19
+1140,20,12886.52,Male,Master,74.02,2.5,South,False,2023-02-22
+1141,37,27760.58,Male,High School,73.04,8.0,North,False,2023-02-25
+1142,50,138028.74,Female,Master,62.42,6.3,East,True,2023-02-28
+1143,18,29505.35,Male,Bachelor,116.94,9.6,West,True,2023-03-03
+1144,37,10910.55,Female,High School,25.11,1.4,West,False,2023-03-06
+1145,38,29834.05,Non-binary,,121.02,3.4,South,False,2023-03-09
+1146,44,29197.0,Male,Bachelor,117.04,6.4,South,False,2023-03-12
+1147,20,4198.53,Female,Master,215.26,,North,True,2023-03-15
+1148,19,34771.87,Male,Master,269.05,,West,False,2023-03-18
+1149,41,30189.59,Female,Master,87.09,7.8,West,True,2023-03-21
+1150,38,63383.9,Male,Bachelor,54.0,1.9,East,True,2023-03-24
+1151,38,159398.86,Female,Bachelor,45.03,5.6,West,False,2023-03-27
+1152,39,89433.63,Female,High School,32.47,5.6,East,False,2023-03-30
+1153,26,29286.71,Female,Bachelor,8.91,4.3,East,True,2023-04-02
+1154,37,14984.61,Female,Bachelor,62.88,9.4,North,False,2023-04-05
+1155,38,284556.71,Female,High School,47.26,8.4,South,True,2023-04-08
+1156,26,38077.34,Female,High School,509.06,7.3,East,False,2023-04-11
+1157,57,36722.45,Female,Bachelor,122.37,7.4,East,False,2023-04-14
+1158,40,35621.33,Female,Master,63.99,5.2,South,True,2023-04-17
+1159,20,42551.39,Male,PhD,130.29,9.3,West,False,2023-04-20
+1160,42,32354.61,Female,PhD,22.48,7.3,North,False,2023-04-23
+1161,23,22949.94,Female,Bachelor,88.06,7.6,South,False,2023-04-26
+1162,44,,Female,Bachelor,147.62,8.8,East,False,2023-04-29
+1163,48,35376.3,Male,Bachelor,100.68,3.5,East,True,2023-05-02
+1164,25,,Female,Master,77.07,8.3,East,True,2023-05-05
+1165,46,20531.66,Male,High School,763.66,2.8,North,False,2023-05-08
+1166,39,39543.01,Female,Bachelor,318.43,4.1,North,False,2023-05-11
+1167,44,29614.47,Male,Master,146.49,4.0,East,True,2023-05-14
+1168,57,120957.48,Female,Bachelor,126.38,9.8,East,False,2023-05-17
+1169,32,4355.63,Non-binary,Bachelor,145.4,8.7,North,True,2023-05-20
+1170,25,86960.17,Male,Bachelor,33.72,7.3,East,False,2023-05-23
+1171,24,98407.09,Non-binary,High School,75.41,7.5,South,False,2023-05-26
+1172,25,6913.89,Male,Bachelor,6.04,6.1,East,True,2023-05-29
+1173,34,27607.7,Female,Bachelor,96.81,9.5,West,False,2023-06-01
+1174,39,,Female,High School,117.47,5.5,North,False,2023-06-04
+1175,38,11778.02,Female,High School,38.77,4.4,North,False,2023-06-07
+1176,44,19491.75,Female,Master,498.76,2.5,East,False,2023-06-10
+1177,35,14936.14,Female,High School,360.29,8.1,East,False,2023-06-13
+1178,52,147534.36,Male,Bachelor,192.1,7.6,East,False,2023-06-16
+1179,31,76767.97,Male,High School,114.34,4.5,West,False,2023-06-19
+1180,67,100432.79,Female,PhD,306.0,1.2,West,False,2023-06-22
+1181,42,64688.43,Female,High School,21.0,8.6,West,False,2023-06-25
+1182,24,14717.0,Female,Bachelor,234.46,1.1,South,False,2023-06-28
+1183,22,23870.14,Female,Master,20.0,7.3,South,True,2023-07-01
+1184,40,,Male,Master,237.14,9.7,South,False,2023-07-04
+1185,32,13660.96,Female,High School,48.4,4.9,North,False,2023-07-07
+1186,43,64241.12,Male,Master,314.45,3.1,East,False,2023-07-10
+1187,40,29963.63,Female,Bachelor,432.47,,North,False,2023-07-13
+1188,34,26907.04,Male,Bachelor,24.17,8.4,West,False,2023-07-16
+1189,24,,Male,High School,93.17,5.9,East,False,2023-07-19
+1190,18,51813.74,Male,High School,594.4,9.7,East,False,2023-07-22
+1191,29,27206.93,Male,Master,99.08,1.5,South,True,2023-07-25
+1192,45,91808.84,Female,Bachelor,298.77,5.5,North,False,2023-07-28
+1193,37,15292.98,Male,Bachelor,133.28,7.5,North,False,2023-07-31
+1194,20,59441.53,Male,Master,70.58,8.8,South,False,2023-08-03
+1195,37,58365.54,Male,Master,50.49,2.6,North,True,2023-08-06
+1196,39,28349.45,Male,High School,34.08,8.2,East,False,2023-08-09
+1197,24,47141.38,Male,Bachelor,215.2,6.0,West,False,2023-08-12
+1198,36,13347.83,Male,High School,73.3,4.6,West,True,2023-08-15
+1199,35,76055.73,Female,Master,107.39,2.2,East,False,2023-08-18
+1200,21,31322.07,Female,Bachelor,101.69,8.8,North,False,2023-08-21
+1201,39,23904.49,Female,PhD,129.16,2.4,West,False,2023-08-24
+1202,41,84053.38,Female,High School,301.01,,West,False,2023-08-27
+1203,47,20671.79,Male,High School,592.45,3.6,North,False,2023-08-30
+1204,47,11769.08,Female,High School,78.53,8.8,East,True,2023-09-02
+1205,18,10453.55,Female,High School,263.62,7.1,North,False,2023-09-05
+1206,23,58971.41,Female,High School,216.92,,West,False,2023-09-08
+1207,41,13038.43,Male,PhD,127.83,3.3,West,False,2023-09-11
+1208,41,147832.53,Male,High School,468.7,6.6,North,True,2023-09-14
+1209,41,6866.82,Male,High School,33.56,6.1,West,True,2023-09-17
+1210,80,141091.67,Male,Master,17.36,8.5,East,False,2023-09-20
+1211,41,42993.92,Female,Bachelor,288.58,9.2,West,False,2023-09-23
+1212,48,33611.7,Female,Master,86.75,1.1,South,False,2023-09-26
+1213,46,23483.77,Female,High School,281.57,7.1,West,False,2023-09-29
+1214,42,49976.54,Female,Bachelor,335.37,1.5,North,True,2023-10-02
+1215,31,35238.42,Female,High School,9.67,5.9,South,True,2023-10-05
+1216,44,87784.61,Female,High School,322.43,3.6,North,False,2023-10-08
+1217,25,39790.45,Non-binary,PhD,89.22,3.8,West,False,2023-10-11
+1218,32,40955.5,Male,High School,107.13,4.2,West,True,2023-10-14
+1219,29,27149.4,Male,Bachelor,147.76,6.6,West,False,2023-10-17
+1220,35,34698.21,Male,Bachelor,391.33,4.0,West,False,2023-10-20
+1221,62,46455.09,Female,,2.9,7.6,North,False,2023-10-23
+1222,18,9245.25,Female,Master,97.18,4.6,South,False,2023-10-26
+1223,43,,Male,High School,174.58,1.6,North,False,2023-10-29
+1224,18,65815.54,Female,Bachelor,192.4,,North,False,2023-11-01
+1225,29,41634.83,Male,PhD,176.91,3.6,North,False,2023-11-04
+1226,48,31345.1,Female,Bachelor,21.66,4.9,South,False,2023-11-07
+1227,35,36855.02,Male,PhD,53.37,7.2,North,False,2023-11-10
+1228,22,47957.25,Male,High School,66.64,4.0,North,False,2023-11-13
+1229,26,23580.9,Female,Bachelor,244.78,1.5,North,False,2023-11-16
+1230,43,19484.14,Male,High School,49.02,4.4,North,False,2023-11-19
+1231,26,42475.22,Male,Master,35.49,9.5,West,False,2023-11-22
+1232,37,16602.39,Male,PhD,473.55,6.8,East,True,2023-11-25
+1233,35,50342.36,Female,High School,1.34,7.0,West,False,2023-11-28
+1234,27,9301.52,Female,Bachelor,919.32,6.7,South,False,2023-12-01
+1235,60,82728.92,Male,High School,169.43,,North,False,2023-12-04
+1236,42,53001.63,Female,Bachelor,264.45,4.8,East,False,2023-12-07
+1237,18,44570.34,Female,Bachelor,52.35,7.8,South,True,2023-12-10
+1238,37,79710.2,Male,PhD,2.16,1.9,North,False,2023-12-13
+1239,27,137637.62,Male,Bachelor,200.84,3.5,North,True,2023-12-16
+1240,45,81756.13,Male,Bachelor,269.5,3.5,North,False,2023-12-19
+1241,25,8327.35,Male,High School,202.34,4.9,North,False,2023-12-22
+1242,33,13047.33,Female,High School,23.12,9.8,South,False,2023-12-25
+1243,41,22029.66,Male,High School,210.02,1.6,East,False,2023-12-28
+1244,45,37081.48,Female,High School,219.75,5.7,North,False,2023-12-31
+1245,20,54947.16,Female,Master,161.18,2.6,North,False,2024-01-03
+1246,30,20320.9,Male,Bachelor,217.94,9.7,West,False,2024-01-06
+1247,29,42167.85,Female,Bachelor,280.54,2.0,North,False,2024-01-09
+1248,27,19844.73,Male,High School,142.63,4.6,South,False,2024-01-12
+1249,56,22265.32,Non-binary,Master,13.92,7.6,West,False,2024-01-15
+1250,39,11786.04,Female,Master,100.31,7.3,North,False,2024-01-18
+1251,19,17351.14,Female,High School,12.12,4.8,North,False,2024-01-21
+1252,46,12315.97,Female,Master,78.52,4.1,South,False,2024-01-24
+1253,60,16635.62,Male,Bachelor,78.41,4.6,South,False,2024-01-27
+1254,47,84365.47,Female,High School,10.24,3.4,East,False,2024-01-30
+1255,18,16991.71,Non-binary,Bachelor,64.35,2.8,West,False,2024-02-02
+1256,29,298315.12,Female,Bachelor,17.65,5.3,North,False,2024-02-05
+1257,50,53887.53,Female,High School,247.72,3.4,East,False,2024-02-08
+1258,26,42102.77,Female,PhD,442.58,3.6,South,False,2024-02-11
+1259,40,18275.45,Male,Master,11.26,6.9,North,False,2024-02-14
+1260,44,63592.31,Male,Bachelor,465.55,9.7,East,True,2024-02-17
+1261,23,22913.69,Female,Bachelor,110.9,6.4,North,False,2024-02-20
+1262,34,,Male,Bachelor,53.41,1.7,South,True,2024-02-23
+1263,18,281550.65,Female,Bachelor,12.0,1.7,North,False,2024-02-26
+1264,22,33629.27,Female,Bachelor,104.16,,South,False,2024-02-29
+1265,31,91073.18,Male,High School,237.36,3.7,South,False,2024-03-03
+1266,20,20691.1,Male,Bachelor,184.18,1.8,West,False,2024-03-06
+1267,54,35313.1,Female,Master,7.73,6.4,North,False,2024-03-09
+1268,18,149737.72,Male,Bachelor,11.35,6.6,South,False,2024-03-12
+1269,29,21991.83,Female,High School,77.34,,South,False,2024-03-15
+1270,36,154810.78,Male,Master,52.5,3.4,East,True,2024-03-18
+1271,52,63972.05,Female,High School,39.67,1.1,East,True,2024-03-21
+1272,18,23156.4,Male,High School,49.49,9.7,East,False,2024-03-24
+1273,48,60230.02,Female,High School,244.05,3.3,East,False,2024-03-27
+1274,35,79066.42,Female,Bachelor,397.24,7.1,West,False,2024-03-30
+1275,23,59721.54,Female,Master,77.9,7.4,South,False,2024-04-02
+1276,40,10340.47,Male,Bachelor,354.85,6.5,South,False,2024-04-05
+1277,37,20298.26,Female,High School,58.18,3.8,West,False,2024-04-08
+1278,27,29791.7,Female,Master,97.06,3.4,West,False,2024-04-11
+1279,35,34216.16,Male,Master,38.43,6.4,West,False,2024-04-14
+1280,30,59667.2,Male,Master,153.45,8.8,South,False,2024-04-17
+1281,36,41863.13,Male,High School,579.35,9.5,North,False,2024-04-20
+1282,42,12478.03,Female,Bachelor,138.76,2.0,South,False,2024-04-23
+1283,54,49225.07,Female,PhD,66.43,2.4,East,False,2024-04-26
+1284,20,59187.67,Female,Master,156.54,9.5,South,False,2024-04-29
+1285,60,56830.72,Male,High School,19.67,7.6,South,False,2024-05-02
+1286,18,86217.17,Male,High School,329.27,8.9,West,False,2024-05-05
+1287,33,70766.27,Female,Bachelor,104.9,2.8,South,False,2024-05-08
+1288,42,52435.76,Female,PhD,89.5,,West,False,2024-05-11
+1289,38,34333.18,Non-binary,Bachelor,132.23,7.3,South,False,2024-05-14
+1290,27,9616.46,Male,Bachelor,147.04,7.1,South,True,2024-05-17
+1291,32,51210.23,Female,High School,11.17,4.7,South,True,2024-05-20
+1292,29,42879.54,Male,Bachelor,172.15,1.1,East,False,2024-05-23
+1293,27,45128.22,Male,Master,41.55,6.2,North,False,2024-05-26
+1294,45,13076.88,Female,Bachelor,187.74,3.3,North,True,2024-05-29
+1295,39,15293.07,Female,Master,259.35,5.1,West,False,2024-06-01
+1296,26,84332.47,Non-binary,PhD,244.41,9.6,North,False,2024-06-04
+1297,45,35184.32,Male,High School,120.61,4.6,East,False,2024-06-07
+1298,38,62642.58,Male,Bachelor,110.15,8.6,East,False,2024-06-10
+1299,44,37147.61,Female,High School,23.13,2.7,South,False,2024-06-13
+1300,42,37190.36,Female,Master,223.98,7.1,East,False,2024-06-16
+1301,25,76928.14,Male,Bachelor,47.5,9.8,North,True,2024-06-19
+1302,28,24032.54,Male,Bachelor,102.98,1.9,East,True,2024-06-22
+1303,43,39218.22,Male,Master,50.17,1.1,South,False,2024-06-25
+1304,42,25088.87,Female,Bachelor,21.55,4.9,East,True,2024-06-28
+1305,34,,Male,PhD,148.96,1.8,North,False,2024-07-01
+1306,36,28357.94,Male,Bachelor,8.38,7.7,East,False,2024-07-04
+1307,50,43377.97,Male,High School,207.13,9.2,North,False,2024-07-07
+1308,27,,Male,Bachelor,57.32,4.9,North,True,2024-07-10
+1309,41,99171.4,Male,Master,0.02,3.3,North,False,2024-07-13
+1310,32,17753.08,Female,Bachelor,107.35,4.9,North,False,2024-07-16
+1311,32,31272.76,Male,Master,7.2,7.5,West,False,2024-07-19
+1312,48,25545.47,Female,PhD,48.48,1.1,North,True,2024-07-22
+1313,44,115564.29,Male,,184.13,6.3,West,False,2024-07-25
+1314,44,42499.34,Female,PhD,9.71,6.5,West,False,2024-07-28
+1315,50,82907.07,Female,High School,274.27,6.7,East,False,2024-07-31
+1316,35,11065.1,Female,High School,0.57,3.2,North,False,2024-08-03
+1317,43,44965.02,Female,High School,42.52,7.4,South,True,2024-08-06
+1318,31,,Male,Master,202.58,,East,True,2024-08-09
+1319,38,38786.49,Male,Bachelor,57.03,2.8,South,False,2024-08-12
+1320,33,85168.28,Female,High School,16.12,8.9,North,False,2024-08-15
+1321,36,24008.64,Non-binary,Bachelor,67.0,7.6,East,False,2024-08-18
+1322,42,112137.15,Female,Bachelor,47.29,1.1,West,False,2024-08-21
+1323,25,228460.48,Female,High School,277.45,3.2,East,True,2024-08-24
+1324,60,27166.21,Female,Master,56.39,2.9,North,False,2024-08-27
+1325,22,25427.79,Female,Master,233.34,3.4,East,False,2024-08-30
+1326,20,116158.11,Male,Bachelor,333.67,3.2,North,False,2024-09-02
+1327,48,128496.6,Female,PhD,85.33,1.6,North,False,2024-09-05
+1328,44,23901.87,Non-binary,Bachelor,361.1,5.1,West,False,2024-09-08
+1329,42,25948.02,Male,PhD,71.06,7.6,North,False,2024-09-11
+1330,42,28986.12,Female,Bachelor,498.96,6.5,North,False,2024-09-14
+1331,34,12387.46,Male,Bachelor,14.03,7.1,North,False,2024-09-17
+1332,24,17414.85,Female,High School,174.24,1.7,West,False,2024-09-20
+1333,35,16263.64,Male,Master,102.13,9.6,East,False,2024-09-23
+1334,26,19648.61,Female,Bachelor,73.57,8.5,East,True,2024-09-26
+1335,46,,Female,High School,150.24,,East,False,2024-09-29
+1336,33,43799.24,Male,High School,182.54,8.4,North,False,2024-10-02
+1337,25,125542.6,Female,Bachelor,0.66,9.4,South,False,2024-10-05
+1338,31,16339.11,Female,Bachelor,27.4,5.9,South,False,2024-10-08
+1339,39,79814.3,Female,,187.27,2.8,North,False,2024-10-11
+1340,28,30601.64,Male,Master,164.67,6.6,South,True,2024-10-14
+1341,25,34906.52,Male,High School,507.42,7.7,West,False,2024-10-17
+1342,37,62308.65,Male,Master,214.72,7.6,North,False,2024-10-20
+1343,37,14791.71,Non-binary,High School,451.7,5.7,North,False,2024-10-23
+1344,28,49312.25,Female,Master,181.87,1.6,North,False,2024-10-26
+1345,29,41488.09,Female,Master,53.08,4.3,North,False,2024-10-29
+1346,37,53850.18,Female,Bachelor,16.7,,West,True,2024-11-01
+1347,18,45767.75,Female,Master,228.37,,South,True,2024-11-04
+1348,18,258911.12,Female,Bachelor,154.99,5.8,South,False,2024-11-07
+1349,26,21803.11,Male,Bachelor,7.41,3.4,East,False,2024-11-10
+1350,32,23746.79,Female,Master,66.95,4.3,North,False,2024-11-13
+1351,38,22059.26,Male,Bachelor,471.29,9.1,South,True,2024-11-16
+1352,52,23286.25,Female,Bachelor,104.09,7.0,South,False,2024-11-19
+1353,45,21809.27,Female,Bachelor,85.04,8.1,East,False,2024-11-22
+1354,33,94015.34,Female,Master,91.79,5.1,West,False,2024-11-25
+1355,34,113142.5,Male,Bachelor,35.15,6.7,East,True,2024-11-28
+1356,22,23003.53,Male,High School,69.0,3.2,South,True,2024-12-01
+1357,34,18659.59,Male,Master,69.26,7.3,West,False,2024-12-04
+1358,31,52951.54,Male,Master,8.07,4.8,North,False,2024-12-07
+1359,38,23346.95,Male,High School,218.87,5.0,North,False,2024-12-10
+1360,25,60255.28,Female,High School,80.81,6.8,North,True,2024-12-13
+1361,41,42716.41,Female,High School,259.05,,South,False,2024-12-16
+1362,53,10801.12,Male,Bachelor,284.92,1.6,South,False,2024-12-19
+1363,33,125242.13,Male,Bachelor,35.74,8.4,East,False,2024-12-22
+1364,39,152772.04,Male,,160.66,3.6,West,False,2024-12-25
+1365,43,22242.7,Female,Bachelor,95.88,5.0,South,False,2024-12-28
+1366,30,26631.2,Female,Bachelor,318.24,1.2,South,True,2024-12-31
+1367,37,45646.96,Female,Bachelor,36.45,3.7,North,False,2025-01-03
+1368,35,47456.34,Female,Master,169.89,5.5,North,False,2025-01-06
+1369,36,61502.64,Non-binary,Bachelor,140.38,1.5,East,False,2025-01-09
+1370,25,181346.28,Female,PhD,52.5,5.4,South,False,2025-01-12
+1371,35,31522.04,Male,,22.03,9.3,West,False,2025-01-15
+1372,40,19174.99,Female,High School,158.18,,North,True,2025-01-18
+1373,52,12046.68,Male,Bachelor,201.25,7.9,North,False,2025-01-21
+1374,46,20236.76,Female,Bachelor,56.89,,South,True,2025-01-24
+1375,60,35365.73,Male,Bachelor,155.27,,North,True,2025-01-27
+1376,25,152610.82,Female,High School,75.41,3.3,North,False,2025-01-30
+1377,45,24002.44,Female,High School,187.35,2.4,East,False,2025-02-02
+1378,37,43435.41,Female,Master,33.32,2.4,North,False,2025-02-05
+1379,61,35841.5,Female,High School,331.38,1.6,East,False,2025-02-08
+1380,25,93968.47,Male,Master,50.83,2.7,North,False,2025-02-11
+1381,24,274181.6,Male,High School,68.78,7.0,North,False,2025-02-14
+1382,27,23749.22,Male,Bachelor,8.98,8.9,South,False,2025-02-17
+1383,18,24549.54,Male,Bachelor,17.74,8.3,West,False,2025-02-20
+1384,28,83728.0,Female,Bachelor,108.81,7.2,South,False,2025-02-23
+1385,25,62662.17,Male,Bachelor,46.71,2.0,East,False,2025-02-26
+1386,36,159112.35,Non-binary,High School,270.71,3.6,North,False,2025-03-01
+1387,39,57938.8,Female,High School,2.22,3.8,East,False,2025-03-04
+1388,57,27243.39,Female,Bachelor,71.49,3.2,North,False,2025-03-07
+1389,46,58251.43,Male,Bachelor,61.73,5.6,East,True,2025-03-10
+1390,28,88164.78,Female,PhD,2.93,5.8,East,False,2025-03-13
+1391,24,,Female,Master,19.92,4.2,West,True,2025-03-16
+1392,40,54492.55,Female,Master,80.07,4.2,South,False,2025-03-19
+1393,19,85249.69,Female,Master,101.85,8.5,North,False,2025-03-22
+1394,56,92543.72,Female,Bachelor,77.7,8.1,North,False,2025-03-25
+1395,49,109724.42,Male,High School,113.55,3.8,West,False,2025-03-28
+1396,29,61020.67,Female,,135.63,9.2,South,False,2025-03-31
+1397,18,31770.88,Male,Bachelor,1.5,9.6,East,False,2025-04-03
+1398,51,40838.11,Male,Bachelor,93.57,3.9,North,False,2025-04-06
+1399,33,95340.23,Male,High School,496.56,4.2,South,False,2025-04-09
+1400,49,18891.2,Male,Bachelor,109.79,5.6,North,True,2025-04-12
+1401,18,48773.32,Male,Bachelor,169.77,9.5,West,True,2025-04-15
+1402,27,26511.37,Male,Master,56.07,8.9,East,False,2025-04-18
+1403,35,37160.28,Non-binary,Bachelor,223.08,1.9,West,False,2025-04-21
+1404,35,100988.46,Female,,222.37,4.5,North,False,2025-04-24
+1405,29,42314.25,Non-binary,PhD,110.5,6.0,East,False,2025-04-27
+1406,42,,Male,High School,559.54,5.5,East,True,2025-04-30
+1407,22,12235.72,Male,Bachelor,20.12,2.7,South,True,2025-05-03
+1408,33,65973.13,Female,High School,2.56,8.7,West,False,2025-05-06
+1409,36,60863.4,Male,Master,220.55,7.1,West,True,2025-05-09
+1410,41,204966.9,Male,PhD,246.88,8.5,West,False,2025-05-12
+1411,43,28389.58,Female,High School,19.21,8.7,East,False,2025-05-15
+1412,21,,Male,Master,46.3,7.7,North,False,2025-05-18
+1413,18,44333.99,Female,High School,2.66,5.0,North,True,2025-05-21
+1414,50,128278.97,Female,PhD,52.07,6.5,West,True,2025-05-24
+1415,38,33649.84,Male,Master,222.51,2.4,North,True,2025-05-27
+1416,26,45397.72,Male,Master,109.46,,East,False,2025-05-30
+1417,53,59060.48,Female,High School,64.18,2.6,East,False,2025-06-02
+1418,36,42162.53,Female,PhD,69.72,7.2,East,False,2025-06-05
+1419,49,,Male,Master,0.2,3.1,West,False,2025-06-08
+1420,35,42415.62,Non-binary,Bachelor,53.46,,South,False,2025-06-11
+1421,59,85725.48,Male,Master,155.96,2.5,South,True,2025-06-14
+1422,56,15975.12,Female,High School,548.57,1.0,North,False,2025-06-17
+1423,32,40391.54,Non-binary,Master,281.66,7.5,South,False,2025-06-20
+1424,46,20741.74,Male,High School,3.58,,North,False,2025-06-23
+1425,42,94469.97,Male,Master,343.24,5.6,South,False,2025-06-26
+1426,51,10736.99,Male,Bachelor,229.32,2.5,West,False,2025-06-29
+1427,23,23222.17,Male,High School,227.38,1.8,West,False,2025-07-02
+1428,43,49107.62,Male,High School,91.87,1.2,North,False,2025-07-05
+1429,47,127060.58,Female,High School,76.13,,South,False,2025-07-08
+1430,18,34454.67,Male,Bachelor,54.13,9.0,West,False,2025-07-11
+1431,20,23291.42,Female,Bachelor,10.19,3.2,North,False,2025-07-14
+1432,18,163558.44,Non-binary,Bachelor,38.86,4.2,North,False,2025-07-17
+1433,31,11402.51,Female,High School,42.47,1.9,North,False,2025-07-20
+1434,43,,Female,High School,99.27,3.0,East,True,2025-07-23
+1435,53,51637.92,Male,Master,206.42,5.7,North,False,2025-07-26
+1436,35,,Female,High School,96.31,6.5,West,False,2025-07-29
+1437,54,16042.77,Female,PhD,8.94,3.2,South,False,2025-08-01
+1438,18,64002.99,Male,Master,474.76,1.5,South,False,2025-08-04
+1439,18,44136.42,Male,,428.98,4.5,North,True,2025-08-07
+1440,34,23126.56,Female,Bachelor,230.7,3.1,South,False,2025-08-10
+1441,39,13039.73,Male,Master,712.15,3.0,East,True,2025-08-13
+1442,34,72981.84,Male,High School,117.95,,East,False,2025-08-16
+1443,18,,Male,High School,493.59,6.5,East,False,2025-08-19
+1444,33,33545.54,Male,High School,11.79,6.0,East,False,2025-08-22
+1445,19,159103.4,Female,Master,68.28,4.7,West,False,2025-08-25
+1446,43,15427.89,Female,High School,38.31,4.9,West,False,2025-08-28
+1447,39,,Female,Bachelor,32.69,5.9,East,False,2025-08-31
+1448,23,20878.47,Male,PhD,22.76,7.3,North,False,2025-09-03
+1449,28,35014.98,Male,Master,146.09,7.3,North,False,2025-09-06
+1450,22,44120.14,Female,Bachelor,228.02,2.5,North,False,2025-09-09
+1451,34,29941.81,Male,High School,129.52,5.5,East,False,2025-09-12
+1452,46,48129.2,Male,Master,23.84,4.7,South,True,2025-09-15
+1453,23,13343.28,Female,Bachelor,250.0,8.8,South,False,2025-09-18
+1454,41,115267.6,Male,High School,151.57,6.7,West,False,2025-09-21
+1455,28,34005.55,Female,High School,73.69,5.8,West,False,2025-09-24
+1456,25,88772.9,Male,PhD,168.19,2.0,West,True,2025-09-27
+1457,33,47771.3,Male,Bachelor,45.15,6.5,South,False,2025-09-30
+1458,22,52334.05,Male,Master,63.51,2.1,East,False,2025-10-03
+1459,28,57286.13,Non-binary,Master,374.22,,North,True,2025-10-06
+1460,20,,Female,Bachelor,51.48,2.3,North,False,2025-10-09
+1461,58,60729.1,Non-binary,Bachelor,95.23,7.2,North,False,2025-10-12
+1462,35,105168.81,Female,Bachelor,331.28,2.9,South,False,2025-10-15
+1463,26,42498.2,Male,Bachelor,184.51,4.5,South,False,2025-10-18
+1464,37,64036.15,Female,Bachelor,9.63,9.1,West,False,2025-10-21
+1465,33,33799.84,Female,Master,23.9,,North,True,2025-10-24
+1466,32,114931.75,Female,,1.18,5.6,East,False,2025-10-27
+1467,42,21139.24,Male,Master,149.51,4.8,South,False,2025-10-30
+1468,44,153392.05,Female,Bachelor,89.04,1.2,North,False,2025-11-02
+1469,28,35167.36,Male,Bachelor,21.63,8.1,South,False,2025-11-05
+1470,28,11560.85,Male,Bachelor,475.28,1.6,North,False,2025-11-08
+1471,31,40234.64,Female,Bachelor,113.14,5.3,East,False,2025-11-11
+1472,18,21060.59,Female,Master,41.54,6.0,South,True,2025-11-14
+1473,18,71147.81,Male,High School,104.15,6.7,North,False,2025-11-17
+1474,51,21545.04,Male,Bachelor,170.74,7.2,North,False,2025-11-20
+1475,54,25413.94,Female,High School,11.9,3.3,South,False,2025-11-23
+1476,32,,Female,Bachelor,48.18,1.1,West,False,2025-11-26
+1477,41,25289.76,Female,,246.73,7.5,South,True,2025-11-29
+1478,38,5223.36,Non-binary,Bachelor,92.33,5.8,East,False,2025-12-02
+1479,71,10227.93,Female,PhD,118.64,8.5,East,False,2025-12-05
+1480,48,66724.78,Male,Bachelor,85.06,8.4,West,False,2025-12-08
+1481,33,68093.71,Female,Master,6.73,8.6,West,False,2025-12-11
+1482,23,51040.06,Male,Bachelor,27.18,5.4,East,False,2025-12-14
+1483,18,16754.45,Male,Bachelor,88.46,4.0,East,True,2025-12-17
+1484,37,34955.49,Female,High School,35.2,8.1,West,False,2025-12-20
+1485,25,36210.99,Male,High School,7.69,5.1,South,True,2025-12-23
+1486,18,14375.9,Female,Bachelor,278.35,2.7,South,False,2025-12-26
+1487,27,120899.95,Female,Bachelor,596.03,8.7,North,False,2025-12-29
+1488,22,73268.78,Female,High School,236.36,8.9,West,True,2026-01-01
+1489,55,30431.35,Female,High School,288.4,5.2,West,False,2026-01-04
+1490,45,37105.06,Female,High School,41.56,1.7,North,False,2026-01-07
+1491,34,42903.4,Female,PhD,485.2,4.5,East,False,2026-01-10
+1492,52,7091.22,Female,Bachelor,32.9,8.2,South,False,2026-01-13
+1493,35,29799.83,Male,Bachelor,453.71,9.1,North,False,2026-01-16
+1494,24,21044.88,Female,High School,789.42,2.8,West,False,2026-01-19
+1495,53,16296.47,Male,Bachelor,186.57,1.6,North,False,2026-01-22
+1496,41,29001.99,Female,High School,595.64,,North,True,2026-01-25
+1497,22,152993.27,Female,High School,126.44,4.5,East,False,2026-01-28
+1498,32,60637.83,Female,Bachelor,45.07,5.9,East,False,2026-01-31
+1499,24,22995.57,Male,High School,86.17,9.7,North,False,2026-02-03
+1500,18,57415.31,Male,High School,135.05,1.6,East,False,2026-02-06
+1144,37,10910.55,Female,High School,25.11,1.4,West,False,2023-03-06
+1387,39,57938.8,Female,High School,2.22,3.8,East,False,2025-03-04
+1105,33,50551.5,Male,Bachelor,62.46,2.2,North,False,2022-11-09
+1305,34,,Male,PhD,148.96,1.8,North,False,2024-07-01
+1172,25,6913.89,Male,Bachelor,6.04,6.1,East,True,2023-05-29
+1149,41,30189.59,Female,Master,87.09,7.8,West,True,2023-03-21
+1030,31,17615.72,Male,,465.37,8.6,East,True,2022-03-29
+1032,57,9612.16,Female,PhD,0.23,1.9,South,False,2022-04-04
+1320,33,85168.28,Female,High School,16.12,8.9,North,False,2024-08-15
+1470,28,11560.85,Male,Bachelor,475.28,1.6,North,False,2025-11-08
